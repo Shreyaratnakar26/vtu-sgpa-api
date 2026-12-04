@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sgpa-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: sgpa-api
+  template:
+    metadata:
+      labels:
+        app: sgpa-api
+    spec:
+      containers:
+        - name: sgpa-api
+          image: sgpa-api:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000
+          envFrom:
+            - configMapRef:
+                name: sgpa-api-config
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 5000
+            initialDelaySeconds: 3
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 5000
+            initialDelaySeconds: 10
+            periodSeconds: 10

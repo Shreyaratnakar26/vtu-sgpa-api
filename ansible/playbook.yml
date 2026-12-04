@@ -1,0 +1,8 @@
+---
+- name: Configure server and deploy SGPA API
+  hosts: app_servers
+  become: true
+  vars:
+    app_port: 5001          # playbook-level variable overrides the role default
+  roles:
+    - sgpa_api

@@ -1,0 +1,5 @@
+---
+app_name: sgpa-api
+app_port: 5001
+app_directory: /opt/sgpa-api
+app_user: sgpaapi
