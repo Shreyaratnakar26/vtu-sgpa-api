@@ -5,3 +5,6 @@ Pipeline: Git -> Jenkins (test + package, versioned) -> Ansible (systemd service
 
 ## Usage
 POST /sgpa with a subjects list of name, credits and grade.
+
+## Usage
+POST /sgpa with a JSON list of subjects (name, credits, grade) returns the SGPA.
