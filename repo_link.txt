@@ -1,1 +1,1 @@
-https://github.com/<your-username>/vtu-sgpa-api
+https://github.com/Shreyaratnakar26/vtu-sgpa-api
