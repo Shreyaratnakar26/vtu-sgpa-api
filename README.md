@@ -8,3 +8,5 @@ POST /sgpa with a subjects list of name, credits and grade.
 
 ## Usage
 POST /sgpa with a JSON list of subjects (name, credits, grade) returns the SGPA.
+
+CI trigger test.
